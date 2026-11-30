@@ -131,7 +131,7 @@ export const About: React.FC = () => {
 
             <div className="grid grid-cols-2 gap-2.5 sm:gap-3 mb-4">
               <div className="bg-white/5 p-3 sm:p-3.5 rounded-2xl border border-white/5">
-                <div className="text-lg xs:text-xl font-bold text-cyan-300 font-mono-code">250+</div>
+                <div className="text-lg xs:text-xl font-bold text-cyan-300 font-mono-code">300+</div>
                 <div className="text-[11px] sm:text-xs text-slate-400">LeetCode Solved</div>
               </div>
               <div className="bg-white/5 p-3 sm:p-3.5 rounded-2xl border border-white/5">
