@@ -380,8 +380,8 @@ export const ACHIEVEMENTS: AchievementItem[] = [
   {
     title: 'Competitive Programming Mastery',
     organization: 'LeetCode & HackerRank',
-    description: 'Solved 250+ algorithmic problems on LeetCode and 50+ on HackerRank with deep focus on Data Structures & Algorithms (Trees, Graphs, Dynamic Programming, Heap, System Design).',
-    highlight: '250+ LeetCode / 50+ HackerRank',
+    description: 'Solved 300+ algorithmic problems on LeetCode and 50+ on HackerRank with deep focus on Data Structures & Algorithms (Trees, Graphs, Dynamic Programming, Heap, System Design).',
+    highlight: '300+ LeetCode / 50+ HackerRank',
     category: 'Competitive Programming',
     link: 'https://leetcode.com/u/Hemanth_S137/'
   },
@@ -403,7 +403,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
 
 export const QUICK_METRICS = [
   { label: 'CGPA Score', value: '9.43/10', detail: 'Computer Science & Engineering at RNSIT' },
-  { label: 'LeetCode Solved', value: '250+', detail: 'Focused on DS, Algorithms & Complex Systems' },
+  { label: 'LeetCode Solved', value: '300+', detail: 'Focused on DS, Algorithms & Complex Systems' },
   { label: 'Production Internship', value: 'cognitest.io', detail: 'ENMAZ Engineering Services' },
   { label: 'SSRF Vulnerabilities Fixed', value: '100%', detail: 'DNS Rebinding & Egress Pinning' }
 ];

@@ -136,7 +136,7 @@ export const Hero: React.FC = () => {
             <div className="text-[11px] sm:text-xs text-slate-400 font-medium">BE CSE CGPA</div>
           </div>
           <div className="glass-panel p-3.5 sm:p-4 rounded-2xl border-white/5 text-left">
-            <div className="text-xl xs:text-2xl font-extrabold text-purple-400 font-mono-code mb-0.5">250+</div>
+            <div className="text-xl xs:text-2xl font-extrabold text-purple-400 font-mono-code mb-0.5">300+</div>
             <div className="text-[11px] sm:text-xs text-slate-400 font-medium">LeetCode Solved</div>
           </div>
           <div className="glass-panel p-3.5 sm:p-4 rounded-2xl border-white/5 text-left">

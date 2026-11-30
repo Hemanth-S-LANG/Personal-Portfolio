@@ -88,7 +88,7 @@ export const Achievements: React.FC = () => {
         <div className="flex flex-wrap gap-2 sm:gap-2.5 w-full md:w-auto">
           <div className="px-3 sm:px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-[11px] sm:text-xs font-mono-code text-slate-200 flex items-center gap-2">
             <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 flex-shrink-0" />
-            <span>LeetCode 250+ DSA Solved</span>
+            <span>LeetCode 300+ DSA Solved</span>
           </div>
           <div className="px-3 sm:px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-[11px] sm:text-xs font-mono-code text-slate-200 flex items-center gap-2">
             <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 flex-shrink-0" />

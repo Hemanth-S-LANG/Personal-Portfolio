@@ -48,7 +48,7 @@ export const About: React.FC = () => {
             </p>
 
             <p className="text-slate-400 text-xs sm:text-sm leading-relaxed">
-              When I'm not securing production platforms, I participate actively in algorithmic problem solving (250+ solved on LeetCode) and build production platforms for active commercial clients (such as Sapthagiri Studio).
+              When I'm not securing production platforms, I participate actively in algorithmic problem solving (300+ solved on LeetCode) and build production platforms for active commercial clients (such as Sapthagiri Studio).
             </p>
           </div>
 
