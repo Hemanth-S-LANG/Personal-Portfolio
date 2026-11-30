@@ -36,12 +36,19 @@ export interface ExperienceItem {
   role: string;
   company: string;
   companyUrl?: string;
-  location: string;
+  location?: string;
   period: string;
+  status?: string;
   summary: string;
   achievements: string[];
   technologies: string[];
   architectureFocus: string[];
+  takeaways?: string;
+  achievementCategories?: {
+    key: string;
+    label: string;
+    indices: number[];
+  }[];
 }
 
 export interface AchievementItem {

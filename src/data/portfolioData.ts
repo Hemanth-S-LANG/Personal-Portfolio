@@ -362,6 +362,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     companyUrl: 'https://cognitest.io',
     location: 'JP Nagar 8th Phase, Bengaluru',
     period: 'June 2026 – Present',
+    status: 'Active Internship',
     summary: 'Secured and scaled a production API vulnerability testing platform across FastAPI, React, Redux, ARQ, and Redis.',
     achievements: [
       'Identified and remediated multiple SSRF vulnerabilities in a FastAPI-based API testing platform, implementing DNS-rebinding protection, IP-pinned egress validation, and TLS/vhost-safe connection pinning across all outbound execution paths.',
@@ -372,7 +373,37 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Fixed real-time test execution UX: resolved SSE stream handling for abandoned runs, corrected stale test result/run-count displays, and added security headers (HSTS, X-Frame-Options, Referrer-Policy) across the API.'
     ],
     technologies: ['FastAPI', 'React', 'TypeScript', 'Redux', 'PostgreSQL', 'Redis', 'ARQ', 'Anthropic SDK', 'SSE', 'Docker'],
-    architectureFocus: ['Zero-Trust Egress Guard', 'Async Job Queue Scaling', 'LLM Token Spend Analytics', 'Real-Time SSE Telemetry']
+    architectureFocus: ['Zero-Trust Egress Guard', 'Async Job Queue Scaling', 'LLM Token Spend Analytics', 'Real-Time SSE Telemetry'],
+    achievementCategories: [
+      { key: 'security', label: 'SSRF & Security Hardening', indices: [0, 2, 5] },
+      { key: 'async', label: 'Async Queue Scaling (ARQ + Redis)', indices: [1, 4, 5] },
+      { key: 'analytics', label: 'LLM Token Analytics & Dashboard', indices: [3, 4, 5] }
+    ],
+    takeaways: 'Remediated zero-day SSRF risks, eliminated rate limiter database contention by moving to async worker pools (ARQ + Redis), established hard LLM token spend guardrails, and upgraded response integrity with Anthropic SDK structured outputs.'
+  },
+  {
+    id: 'aural-essence',
+    role: 'SDE1 Intern',
+    company: 'Aural Essence Private Limited',
+    period: 'October 2026 – November 2026',
+    status: 'Completed Internship',
+    summary: 'Engineered resilient data extraction, CDP virtual-DOM scraping, and multi-source contact enrichment pipelines across TradeIndia, IndiaMART, and Google sources.',
+    achievements: [
+      'Reverse-engineered Next.js SSR __NEXT_DATA__ blobs, replacing fragile CSS selectors and extracting 13,000+ seller records across 25+ categories from TradeIndia.',
+      'Solved ReactVirtualized\'s DOM-only-renders-visible-rows problem via CDP, enabling full extraction of 2,088 buyer leads from IndiaMART\'s Lead Manager.',
+      'Built a multi-source contact enrichment pipeline (Google AI Overview → Maps → website fallback), achieving ~90% phone recovery on 1,000+ sellers autonomously.',
+      'Fixed phone extraction failures across +91 XX, 08X, and slash-separated formats using broad-pattern regex + phonenumbers E.164 validation, eliminating silent data loss.',
+      'Implemented DOM-based CAPTCHA detection replacing URL-only checks, enabling auto-resumption within 10 seconds of human solve with zero batch loss.',
+      'Added per-row JSON checkpointing across all scrapers, ensuring zero data loss on crashes with incremental reruns on unresolved records only.'
+    ],
+    technologies: ['Python', 'Playwright', 'BeautifulSoup4', 'openpyxl', 'CDP', 'SQLite', 'Git'],
+    architectureFocus: ['SSR Payload Extraction', 'CDP Virtualized DOM', 'Multi-Source Enrichment', 'Fault-Tolerant Checkpointing'],
+    achievementCategories: [
+      { key: 'extraction', label: 'SSR & CDP Extraction', indices: [0, 1] },
+      { key: 'enrichment', label: 'Contact Enrichment & E.164', indices: [2, 3] },
+      { key: 'resilience', label: 'CAPTCHA & Crash Checkpointing', indices: [4, 5] }
+    ],
+    takeaways: 'Replaced brittle CSS selectors with Next.js __NEXT_DATA__ parsing and CDP virtual-scroll extraction, achieved ~90% autonomous phone recovery via multi-source fallback and E.164 validation, and ensured zero batch loss with DOM-based CAPTCHA auto-resumption and per-row JSON checkpointing.'
   }
 ];
 
